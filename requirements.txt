@@ -1,0 +1,33 @@
+# Core ML
+scikit-learn>=1.3
+torch>=2.0
+numpy>=1.24
+pandas>=2.0
+
+# Extended Isolation Forest
+eif>=2.0.0
+
+# Explainability
+shap>=0.44
+
+# MLflow + artifact store
+mlflow>=2.10
+boto3>=1.34          # S3/MinIO client
+
+# CLI
+click>=8.1
+rich>=13.0           # beautiful terminal output
+
+# Config
+python-dotenv>=1.0
+
+# Visualization
+matplotlib>=3.7
+seaborn>=0.13
+
+# Data loading
+requests>=2.31
+
+# Testing
+pytest>=7.4
+pytest-cov>=4.1
